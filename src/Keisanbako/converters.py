@@ -60,7 +60,7 @@ CRYPTO_ID_MAP = {
     "USDT": "tether",
 }
 
-CURRENCY_API_URL = "https://api.frankfurter.app/latest"
+CURRENCY_API_URL = "https://api.frankfurter.dev/v1/latest"
 CRYPTO_API_URL = "https://api.coingecko.com/api/v3/simple/price"
 API_TIMEOUT = 2
 API_MAX_RETRIES = 2
@@ -219,8 +219,8 @@ class CurrencyConverter:
 
         params = {
             "amount": amount,
-            "from": from_code,
-            "to": to_code,
+            "base": from_code,
+            "symbols": to_code,
         }
 
         url = f"{CURRENCY_API_URL}?{urlencode(params)}"

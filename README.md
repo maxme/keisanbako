@@ -138,7 +138,7 @@ Roadmap and past refactoring notes are in [TODO.md](TODO.md). Build notes are in
 ## Known issues
 
 - The 24 failing tests listed above.
-- Currency conversion depends on the Frankfurter (`api.frankfurter.app`) and CoinGecko APIs, so it needs network access.
+- Currency conversion depends on the Frankfurter (`api.frankfurter.dev`) and CoinGecko APIs, so it needs network access.
 - No `LICENSE` file is included yet. The project metadata declares MIT.
 
 ## Contributing
